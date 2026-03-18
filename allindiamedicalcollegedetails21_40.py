@@ -16,12 +16,12 @@ from selenium.common.exceptions import TimeoutException
 # ---------------- URLS ----------------
 BASE_URL = [
   "https://www.shiksha.com/college/college-of-pharmaceutical-sciences-andhra-university-visakhapatnam-188429",
-  "https://www.shiksha.com/college/national-institute-of-pharmaceutical-education-and-research-hajipur-203789",
+  "https://www.shiksha.com/university/jamia-hamdard-delhi-3082",
   "https://www.shiksha.com/college/gmch-chandigarh-government-medical-college-and-hospital-57631",
   "https://www.shiksha.com/college/kasturba-medical-college-mangalore-manipal-academy-of-higher-education-karnataka-other-57653",
-  "https://www.shiksha.com/college/jss-medical-college-jss-academy-of-higher-education-and-research-mysore-58409",
   "https://www.shiksha.com/university/manav-rachna-international-institute-of-research-studies-faridabad-52460",
-  "https://www.shiksha.com/college/university-college-of-medical-sciences-university-of-delhi-dilshad-garden-3874",
+  "https://www.shiksha.com/college/jss-medical-college-jss-academy-of-higher-education-and-research-mysore-58409",
+  "https://www.shiksha.com/college/dayanand-medical-college-and-hospital-ludhiana-52974",
   "https://www.shiksha.com/college/chettinad-academy-of-research-and-education-kelambakkam-chennai-24779",
   "https://www.shiksha.com/college/kle-society-s-college-of-pharmacy-belgaum-146877",
   "https://www.shiksha.com/university/rashtrasant-tukadoji-maharaj-nagpur-university-903",
@@ -32,9 +32,9 @@ BASE_URL = [
   "https://www.shiksha.com/university/kumaun-university-nainital-52573",
   "https://www.shiksha.com/college/sri-venkateswara-college-of-pharmacy-andhra-pradesh-other-60917",
   "https://www.shiksha.com/college/institute-of-medical-sciences-bhu-varanasi-52952",
-  "https://www.shiksha.com/college/bangalore-medical-college-and-research-institute-52956",
   "https://www.shiksha.com/college/seth-gordhandas-sunderdas-medical-college-and-kem-hospital-parel-mumbai-25075",
   "https://www.shiksha.com/college/armed-forces-medical-college-wanowrie-pune-22431",
+  "https://www.shiksha.com/college/bangalore-medical-college-and-research-institute-52956",
 ]
 
 
